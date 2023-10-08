@@ -52,7 +52,7 @@
 
 ### 2. 配置和EFI调整
 
-将以下更改应用于您的配置文件（或从[plist示例](https://pan.daliansky.net/d/APPS/OCLP/config_BCM94360_for_Sonoma.plist)复制它们），并将列出的kexts添加到 `EFI/OC/Kexts` 文件夹中：
+将以下更改应用于您的配置文件（或从[plist示例](https://pan.daliansky.net/d/APPS/OCLP/config_BCM94360_for_Sonoma.plist)复制它们），并将列出的[kexts](https://pan.daliansky.net/blog/OCLP/Kexts.zip)添加到 `EFI/OC/Kexts` 文件夹中：
 
 ### 请使用工具 `OCAT` ，将 `OpenCore` 版本更新到 `v0.9.5` ，打开配置文件： `config.plist`
 
@@ -91,6 +91,8 @@
 - 保存配置文件：`config.plist`，退出 `OCAT`
 
 ### 请使用工具：`OpenCore Legacy Patcher`
+
+OCLP工具[下载链接](https://pan.daliansky.net/d/blog/OCLP/OpenCore-Patcher-GUI.app_v1.0.1.zip)
 
 - 打开工具：`OpenCore Legacy Patcher`
 
